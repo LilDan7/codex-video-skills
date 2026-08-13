@@ -1,0 +1,4 @@
+interface:
+  display_name: "Produce Douyin Video"
+  short_description: "Create reviewed vertical videos from narration with timed storyboards and QA"
+  default_prompt: "Use $produce-douyin-video to turn this narration audio into a reviewed Douyin-ready vertical video."
