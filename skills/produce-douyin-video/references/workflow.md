@@ -30,11 +30,11 @@ Use actual audio timing. Give every sentence a relevant visual. Mark missing evi
    ├─ composition/DESIGN.md
    ├─ composition/index.html
    ├─ verify/
-   ├─ preview.mp4
+   ├─ preview-v1.mp4
    └─ final-v1.mp4
 ```
 
-Create `edl.json` only for edited talking-head footage. Increment versions; never overwrite an earlier final.
+Create `edl.json` only for edited talking-head footage. Increment preview and final versions; never overwrite an earlier reviewable output.
 
 ## Programmatic video checks
 
@@ -49,8 +49,8 @@ When HyperFrames is available, run its current lint, validate, and inspect comma
 ## Final QA
 
 - Complete audio without clipping, silence, duplication, or pops.
-- Sentence-level subtitle sync, two lines maximum, no overlap or occlusion.
-- No black frames, trails, flashes, typos, bad crops, or old-scene residue.
+- Sentence-level subtitle sync, normally within 150 ms of the spoken phrase, two lines maximum, no overlap or occlusion.
+- No unexplained black frame lasting 2 frames or more, trails, flashes, typos, bad crops, or old-scene residue.
 - Claims about payments, views, customers, comments, or outcomes use real evidence.
 - Inspect transitions, long subtitles, first and last two seconds, and at least two middle samples.
 - Confirm codec, dimensions, frame rate, audio track, and duration with `ffprobe`.

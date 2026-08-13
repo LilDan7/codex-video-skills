@@ -3,9 +3,9 @@ name: produce-douyin-video
 description: Turn a narration audio file or talking-head video into a reviewed Douyin-ready vertical video with word-timed transcription, sentence-level storyboard approval, evidence-led visuals, synchronized subtitles and animation, three-segment preview checks, final rendering, and delivery QA. Use when the user asks to 制作口播视频、音频配动画、真人口播粗剪、抖音竖屏成片、逐句分镜 or 字幕同步.
 ---
 
-# Produce Douyin Video
+# 自动剪辑视频
 
-Use audio as the source of truth for timing. Complete transcription and a sentence-level storyboard first; begin production only after the user approves the plan.
+Use audio as the source of truth for timing. Turn the video-production chat workflow into a repeatable process: inspect media, transcribe once, propose sentence-level shots, wait for approval, create synchronized visuals and subtitles, test three key sections, render once, and run delivery QA.
 
 ## Start
 
@@ -13,6 +13,7 @@ Use audio as the source of truth for timing. Complete transcription and a senten
 2. Read [references/workflow.md](references/workflow.md). Merge a user-provided workflow only when it does not conflict with the user's current request.
 3. Prefer video editing, programmatic video, and media-management skills already available in the environment. If `video-use`, `hyperframes`, or `media-use` is available, follow its entry and validation requirements. If a dependency is missing, report the gap and compatible alternatives before installing anything.
 4. Keep original media, earlier renders, and transcription caches unchanged.
+5. Check tools once at cold start: FFmpeg/FFprobe, Node.js 22+, the selected video framework, transcription capability, disk space, and credential availability. Do not reinstall working dependencies for every video.
 
 ## Workflow
 
@@ -26,6 +27,11 @@ Use audio as the source of truth for timing. Complete transcription and a senten
 8. Validate audio/video, subtitle timing, black frames, overlap, trails, privacy, and format through media inspection and sampled frames.
 9. Deliver MP4, SRT, project files, and direct paths; record strategy, sources, exceptions, and the final version in the project log.
 
+## Modes
+
+- **Narration plus animation**: preserve the complete narration, build the visual track around it, and mux the original audio from zero when necessary.
+- **Talking-head automatic edit**: use word timing and pauses to build an edit decision list; remove unusable gaps without cutting words, then add overlays and subtitles on the output timeline.
+
 ## Gates
 
 - Do not start formal editing or full rendering before storyboard approval.
@@ -36,6 +42,7 @@ Use audio as the source of truth for timing. Complete transcription and a senten
 - Redact private names, avatars, order numbers, paths, payments, and chats as needed.
 - Run at most three self-correction rounds. Report remaining defects rather than hiding them with endless rerenders.
 - Never claim the result is fully tested or ready to publish until all declared checks pass.
+- If only audio is wrong, remux audio; if one scene is wrong, validate that range. Do not repeat transcription or rerender the full video without a reason.
 
 ## Default delivery
 

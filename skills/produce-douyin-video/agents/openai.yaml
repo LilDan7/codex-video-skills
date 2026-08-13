@@ -1,4 +1,4 @@
 interface:
-  display_name: "Produce Douyin Video"
-  short_description: "Create reviewed vertical videos from narration with timed storyboards and QA"
-  default_prompt: "Use $produce-douyin-video to turn this narration audio into a reviewed Douyin-ready vertical video."
+  display_name: "自动剪辑视频"
+  short_description: "把口播音频或真人素材自动制作成字幕同步的抖音竖屏成片"
+  default_prompt: "Use $produce-douyin-video to analyze this audio, propose a sentence-level storyboard, and create the video after I approve it."

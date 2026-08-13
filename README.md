@@ -1,9 +1,9 @@
 # Codex Video Skills
 
-Two reusable Codex skills for short-form video production:
+Two reusable Codex skills extracted from the author's real Codex chat workflows:
 
-- `produce-douyin-video`: turn narration or talking-head footage into a reviewed vertical video through timed transcription, storyboard approval, preview checks, and delivery QA.
-- `create-live-clips`: analyze authorized livestream replays or long videos, rank explainable clip candidates, require human review, and export approved vertical clips.
+- `produce-douyin-video`（自动剪辑视频）: turn narration or talking-head footage into a reviewed vertical video through timed transcription, storyboard approval, three preview checks, one full render, and delivery QA.
+- `content-growth-radar`（爆点雷达）: analyze public or authorized short videos, separate transcript/OCR/opinion/inference evidence, explain viral signals, accumulate samples, and generate non-copying topic or learning packages.
 
 ## Install with Codex
 
@@ -12,14 +12,14 @@ Ask Codex to install one or both folders from this repository:
 ```text
 Please install these Codex skills from GitHub:
 - https://github.com/LilDan7/codex-video-skills/tree/main/skills/produce-douyin-video
-- https://github.com/LilDan7/codex-video-skills/tree/main/skills/create-live-clips
+- https://github.com/LilDan7/codex-video-skills/tree/main/skills/content-growth-radar
 ```
 
 After installation, start a new Codex turn and invoke:
 
 ```text
 Use $produce-douyin-video to turn this narration into a reviewed vertical video.
-Use $create-live-clips to analyze this authorized replay and export reviewed clips.
+Use $content-growth-radar to analyze this video and generate evidence-based new topics.
 ```
 
 These skills describe guarded workflows. They do not bundle FFmpeg, transcription models, video frameworks, or third-party credentials. Codex must inspect the recipient's environment, report missing dependencies, and obtain required approvals before installing software, downloading protected media, publishing, or uploading files.

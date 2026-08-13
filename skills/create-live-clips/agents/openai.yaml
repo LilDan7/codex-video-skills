@@ -1,4 +1,0 @@
-interface:
-  display_name: "Create Live Clips"
-  short_description: "Find explainable moments in authorized replays and export reviewed vertical clips"
-  default_prompt: "Use $create-live-clips to analyze this authorized replay and export reviewed vertical clips."

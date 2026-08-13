@@ -1,0 +1,4 @@
+interface:
+  display_name: "爆点雷达"
+  short_description: "拆解短视频爆点证据，沉淀样本并生成可迁移选题"
+  default_prompt: "Use $content-growth-radar to analyze this video, explain its viral signals with evidence, and generate non-copying topic directions."
