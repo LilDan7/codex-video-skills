@@ -2,7 +2,7 @@
 
 Two reusable Codex skills extracted from the author's real Codex chat workflows:
 
-- `produce-douyin-video`（自动剪辑视频）: turn narration or talking-head footage into a reviewed vertical video through timed transcription, storyboard approval, three preview checks, one full render, and delivery QA.
+- `produce-douyin-video`（自动剪辑视频）: turn narration or talking-head footage into a reviewed or explicitly autonomous vertical-video workflow through timed transcription, a persisted storyboard, three preview checks, one full render, and delivery QA.
 - `content-growth-radar`（爆点雷达）: analyze public or authorized short videos, separate transcript/OCR/opinion/inference evidence, explain viral signals, accumulate samples, and generate non-copying topic or learning packages.
 
 ## Install with Codex

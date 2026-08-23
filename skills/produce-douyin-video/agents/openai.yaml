@@ -1,4 +1,4 @@
 interface:
   display_name: "自动剪辑视频"
   short_description: "把口播音频或真人素材自动制作成字幕同步的抖音竖屏成片"
-  default_prompt: "Use $produce-douyin-video to analyze this audio, propose a sentence-level storyboard, and create the video after I approve it."
+  default_prompt: "Use $produce-douyin-video to analyze this source, create a timed storyboard, honor my requested review or autonomous mode, render the video, and run delivery QA."

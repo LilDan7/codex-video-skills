@@ -53,4 +53,21 @@ Offer the route that matches the user's goal:
 7. 五个差异化候选选题，含前3秒、角度和依据
 8. 下一步：想选题、学习方法或继续积累样本
 
+When the user wants to produce one selected topic, append a compact `production_handoff` block:
+
+```yaml
+production_handoff:
+  topic: ""
+  opening_hook: ""
+  intended_audience: ""
+  narrative_beats: []
+  direct_evidence: []
+  required_assets: []
+  uncertainties: []
+  prohibited_claims: []
+  target_length_seconds: null
+```
+
+This is an input contract for `produce-douyin-video`, not proof that the topic will perform. Keep unknown fields empty or explicit; never fabricate assets, metrics, or user experience to complete the block.
+
 Read [references/workflow.md](references/workflow.md) for the evidence schema, metrics, sample loop, and prompt contracts.
